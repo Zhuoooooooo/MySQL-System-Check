@@ -1,0 +1,15 @@
+{
+  "name": "mysql-dba",
+  "owner": {
+    "name": "YOUR_NAME",
+    "email": "your-email@example.com"
+  },
+  "plugins": [
+    {
+      "name": "mysql-dba",
+      "source": "./plugins/mysql-dba",
+      "description": "MySQL DBA 效能分析工具：整合 mysqld_exporter / node_exporter Prometheus 指標、ELK slow log、my.cnf 設定，自動交叉分析並提供效能優化與參數調整建議",
+      "version": "1.0.0"
+    }
+  ]
+}

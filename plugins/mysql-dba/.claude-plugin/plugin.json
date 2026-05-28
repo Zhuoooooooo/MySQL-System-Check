@@ -1,0 +1,17 @@
+{
+  "name": "mysql-dba",
+  "description": "MySQL DBA 效能分析工具：整合 mysqld_exporter / node_exporter 指標、ELK slow log、my.cnf 設定，提供效能診斷與參數優化建議",
+  "version": "1.0.0",
+  "author": {
+    "name": "YOUR_NAME",
+    "email": "your-email@example.com"
+  },
+  "keywords": [
+    "mysql",
+    "dba",
+    "performance",
+    "slow-log",
+    "innodb",
+    "optimization"
+  ]
+}
